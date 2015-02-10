@@ -12,3 +12,4 @@ In order to run the script from root, we put the script in a directory already i
 # chown root:root /usr/local/sbin/rsnapshot
 # chmod 700 /usr/local/sbin/rsnapshot
 ```
+[[back|https://github.com/hoo2/rsnapshot/wiki]]
