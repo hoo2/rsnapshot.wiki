@@ -1,6 +1,3 @@
-Installation
-============
-
 For examble in a debian system we make sure we have rsync
 ```
 # aptitude install rsync
