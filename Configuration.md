@@ -53,3 +53,5 @@ REMOTE_DIR=/home/mybackup/
 
 ROTATION_STRING=backup
 ```
+
+[[back|https://github.com/hoo2/rsnapshot/wiki]]
