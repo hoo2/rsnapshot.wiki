@@ -1,6 +1,3 @@
-Configuration
-=============
- 
 rsnapshot can read a configuration file(/etc/rsnapshot.conf) if exist. The format is:
 ```
 VAR=VALUE
