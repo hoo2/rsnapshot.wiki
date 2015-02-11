@@ -2,7 +2,7 @@ rsnapshot is a tool capable of taking incremental rotating backups in a local di
 
 rsnapshot can push/pull a backup to/from a remote location.
 
-[[Instalation|Instalation]]
+[[Installation|Installation]]
 
 [[Configuration|Configuration]]
 
